@@ -104,7 +104,7 @@
 ## 📊 GitHub Stats and Activity
 
 ### 📚 Problem Solving Stats
-
+![LeetCode Stats](https://leetcard.jacoblin.cool/windowed18?theme=light)
 [![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=windowed)](https://solved.ac/windowed)
 
 ### 🔥 Streak Stats
