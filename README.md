@@ -15,6 +15,28 @@
 - 💬 If you have any questions, **just ask me**.
 - BTW, I use a **Mac** 💻
 
+## 🌍 Open Source Contributions
+
+### 🔭 [pinpoint-apm/pinpoint-c-agent](https://github.com/pinpoint-apm/pinpoint-c-agent) · APM agent for Python/PHP
+
+I ran Pinpoint on production Python services, reported the problems I hit, and worked with the maintainers until each one was resolved.
+
+| | Issue | Outcome |
+|---|---|---|
+| 🐛 | [#626](https://github.com/pinpoint-apm/pinpoint-c-agent/issues/626) `add_clue` returned a result with an error set | Reproduced with the maintainers; fixed in `pinpointPy 1.3.1` |
+| 🐛 | [#601](https://github.com/pinpoint-apm/pinpoint-c-agent/issues/601) PinpointPy error handling | Fixed in a patch release |
+| ✨ | [#602](https://github.com/pinpoint-apm/pinpoint-c-agent/issues/602) Support for `psycopg2-binary` | Resolved |
+| 🏗️ | [#604](https://github.com/pinpoint-apm/pinpoint-c-agent/issues/604) ARM build | ARM collector-agent image published |
+| 📝 | [#609](https://github.com/pinpoint-apm/pinpoint-c-agent/issues/609) Excluding URLs from tracing | Led to a new guide ([#610](https://github.com/pinpoint-apm/pinpoint-c-agent/pull/610)) |
+
+### 🤖 [NVIDIA-NeMo/labs-OO-Agents](https://github.com/NVIDIA-NeMo/labs-OO-Agents) · Object-oriented AI agents in Python
+
+- 📝 [#861](https://github.com/NVIDIA-NeMo/labs-OO-Agents/issues/861) Reported that the docs and the authoring skill describe a reserved `reasoning` parameter that the code doesn't enforce
+
+### 🧠 [dure-ai/engine](https://github.com/dure-ai/engine) · ai-mem engine, built in the open
+
+- 🔨 38 merged pull requests: memory recall (BM25 + vector search), Korean term matching, CLI and config refactors, and CI security (pinned actions, zizmor, dependency review)
+
 ## 📫 How to reach me:
 
 <a href="https://blog.hjins.dev"><img src="https://img.shields.io/badge/Blog-메모장-4C9AFF?style=for-the-badge&logo=astro&logoColor=white" /></a>
